@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{c7a7ca0f-0a58-53e0-8583-5d7f1ea58431}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{37352e84-d907-5a24-bbf3-aec6911827a1}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{ce45484d-3632-5037-ac16-721945112b0f}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{06dd64f7-102f-5f4a-a650-fe75ca56bb73}"><labels><label description="名前" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{c7a542eb-3065-5da7-9ead-a6e8157e9716}"><labels><label description="全体の判定" languagecode="1041" /></labels><control id="ya_judgment" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_judgment" disabled="true" /></cell></row>
+<row><cell id="{554e1cfa-25b7-5c98-b2c3-e95fd635b541}"><labels><label description="肯定の割合" languagecode="1041" /></labels><control id="ya_positive" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_positive" disabled="true" /></cell></row>
+<row><cell id="{eea304da-7fff-541a-82e5-df04884fcb4e}"><labels><label description="中立の割合" languagecode="1041" /></labels><control id="ya_neutral" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_neutral" disabled="true" /></cell></row>
+<row><cell id="{c7419d2c-bd90-5aa0-b000-4c83ce7074b4}"><labels><label description="否定の割合" languagecode="1041" /></labels><control id="ya_negative" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_negative" disabled="true" /></cell></row>
+<row><cell id="{c43a9119-bafa-58fc-9e8e-d8b1d7614875}"><labels><label description="文の数" languagecode="1041" /></labels><control id="ya_sentencecount" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_sentencecount" disabled="true" /></cell></row>
+<row><cell id="{80c21e6c-c4d2-5b5b-a3ff-5e54e8f61692}"><labels><label description="文章" languagecode="1041" /></labels><control id="ya_fulltext" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_fulltext" disabled="true" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

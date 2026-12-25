@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{c81f9884-c743-5832-8589-4fcc81c61565}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_name" select="1" icon="1" preview="1"><row name="result" id="ya_sentimentresultid">
+      <cell name="ya_name" width="300" /><cell name="ya_judgment" width="110" /><cell name="ya_positive" width="100" /><cell name="ya_neutral" width="100" /><cell name="ya_negative" width="100" /><cell name="ownerid" width="150" /><cell name="createdon" width="150" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_sentimentresult">
+      <attribute name="ya_sentimentresultid" /><attribute name="ya_name" /><attribute name="ya_judgment" /><attribute name="ya_positive" /><attribute name="ya_neutral" /><attribute name="ya_negative" /><attribute name="ownerid" /><attribute name="createdon" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="createdon" descending="true" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="感情分析の記録の一覧" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
