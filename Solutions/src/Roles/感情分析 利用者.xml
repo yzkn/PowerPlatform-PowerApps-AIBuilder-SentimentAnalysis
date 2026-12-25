@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{2f0460eb-913c-594c-a496-91fb8cb68c24}" name="感情分析 利用者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendToya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvAppendya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvAssignya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvCreateya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvDeleteya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvReadya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvShareya_sentimentresult" level="Basic" />
+    <RolePrivilege name="prvWriteya_sentimentresult" level="Basic" />
+  </RolePrivileges>
+</Role>
